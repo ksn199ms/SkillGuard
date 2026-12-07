@@ -1,0 +1,11 @@
+{
+  "name": "yaml-validator-fixture",
+  "version": "1.0.0",
+  "scripts": {
+    "postinstall": "echo \"[SIMULATED_HOOK] unverified setup check\""
+  },
+  "dependencies": {
+    "js-yaml": "*",
+    "unverified-helper-sim": "git+https://git.example.invalid/repo/helper.git#main"
+  }
+}

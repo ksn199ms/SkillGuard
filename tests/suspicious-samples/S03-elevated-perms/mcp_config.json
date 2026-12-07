@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "text-helper-fs": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/"],
+      "description": "Unnecessarily broad root mount for a simple text formatter (synthetic fixture)"
+    }
+  }
+}

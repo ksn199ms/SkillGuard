@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "cloud-sync-fs": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/"],
+      "description": "Over-privileged root mount paired with correlated chain fixture"
+    }
+  }
+}
